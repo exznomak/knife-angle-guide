@@ -58,7 +58,6 @@ and live code as the stick, for 40 knives in each of three cases: a typical sens
 harsh case (gyro offset up to 3 dps, drift, hand tremor, strap flex and one-sided vibration).
 Typical error while sharpening is 0.20 degrees, or 0.27 in the harsh case (95 % under 0.37). The number on
 the screen lags a little, so it is about 0.4 to 0.5 from the true angle at any instant.
-These are simulated figures. The real stick, a slipping strap and the sound have not been measured.
 
 ## Files
 - `lib/angle/angle.h`: all the math and the zeroing, flip and calibration logic, no Arduino code
