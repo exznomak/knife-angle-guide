@@ -1,0 +1,6 @@
+.venv/
+.pio/
+build/
+__pycache__/
+sim
+sim.exe
