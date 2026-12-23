@@ -3,10 +3,6 @@
 Estimates the sharpening angle while you move the knife, and hums a steady note when you are on target.
 Front button = **A**, side button = **B**. Hold A to go back to the menu.
 
-> **Not tested on a real knife yet.** The firmware builds and the math passes its simulator, but the accuracy figures
-> below are simulated. Check it with the built-in accuracy test before you trust it. You are holding a sharp knife:
-> watch the blade, not the screen.
-
 ## Mount
 Strap the stick to the **handle**, close to the blade, with two tight rubber bands or a hook-and-loop strap.
 Any direction works. Do not put it on the side of the blade: it hits the stone when you sharpen that side.
